@@ -1,0 +1,6 @@
+{
+  "name": "Alderwick",
+  "description": "Build, manage, and defend a thriving medieval village across changing seasons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
